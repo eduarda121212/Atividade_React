@@ -1,0 +1,47 @@
+.app-container {
+    max-width: 500px; 
+    margin: 2rem auto; 
+    font-family: sans-serif; 
+}
+
+
+.form-tarefa { 
+    display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+
+.form-tarefa input[type="text"] {
+    flex: 1; 
+    padding: 8px; 
+}
+
+.tarefa-card { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f4f4f4;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tarefa-card.concluida {
+    opacity: 0.6; 
+    text-decoration: 
+    line-through; 
+}
+
+.btn-excluir { 
+    background: #ff4d4d; 
+    color: white; 
+    border: none; 
+    padding: 5px 10px; 
+    cursor: pointer; 
+}
+
+.contador { 
+    font-size: 0.9rem; 
+    color: #666; 
+}
